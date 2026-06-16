@@ -1,0 +1,2 @@
+This is my new file for DevOps practical exam
+Adding more content in the same file
